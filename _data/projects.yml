@@ -764,8 +764,8 @@
   image_url: /assets/screenshots/makerspace-amiens-2026-27__machinethatdraws2627-groupe02.png
   topics:
     - machine-that-draws
-  language: null
-  updated_at: '2026-11-06T10:52:48Z'
+  language: C++
+  updated_at: '2026-12-04T10:58:35Z'
 - org: Makerspace-Amiens-2026-27
   year: 2026-27
   name: MachineThatDraws2627-Groupe03
@@ -842,8 +842,8 @@
   image_url: /assets/screenshots/makerspace-amiens-2026-27__machinethatdraws2627-groupe08.png
   topics:
     - machine-that-draws
-  language: null
-  updated_at: '2026-11-06T10:42:33Z'
+  language: C
+  updated_at: '2026-12-04T11:40:29Z'
 - org: Makerspace-Amiens-2026-27
   year: 2026-27
   name: MachineThatDraws2627-Groupe09
