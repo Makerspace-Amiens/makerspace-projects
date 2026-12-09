@@ -803,8 +803,8 @@
   image_url: /assets/screenshots/makerspace-amiens-2026-27__machinethatdraws2627-groupe05.png
   topics:
     - machine-that-draws
-  language: null
-  updated_at: '2026-11-06T10:42:17Z'
+  language: C
+  updated_at: '2026-12-08T10:34:20Z'
 - org: Makerspace-Amiens-2026-27
   year: 2026-27
   name: MachineThatDraws2627-Groupe06
