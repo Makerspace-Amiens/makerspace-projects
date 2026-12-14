@@ -859,6 +859,66 @@
   updated_at: '2026-11-10T15:44:03Z'
 - org: Makerspace-Amiens-2026-27
   year: 2026-27
+  name: MachineWeek-Groupe01
+  group: '01'
+  display_name: MachineWeek - Groupe 01
+  description: null
+  repo_url: https://github.com/Makerspace-Amiens-2026-27/MachineWeek-Groupe01
+  pages_url: https://makerspace-amiens-2026-27.github.io/MachineWeek-Groupe01/
+  image_url: /assets/screenshots/makerspace-amiens-2026-27__machineweek-groupe01.png
+  topics: []
+  language: null
+  updated_at: '2026-12-13T14:45:29Z'
+- org: Makerspace-Amiens-2026-27
+  year: 2026-27
+  name: MachineWeek-Groupe02
+  group: '02'
+  display_name: MachineWeek - Groupe 02
+  description: null
+  repo_url: https://github.com/Makerspace-Amiens-2026-27/MachineWeek-Groupe02
+  pages_url: https://makerspace-amiens-2026-27.github.io/MachineWeek-Groupe02/
+  image_url: /assets/screenshots/makerspace-amiens-2026-27__machineweek-groupe02.png
+  topics: []
+  language: null
+  updated_at: '2026-12-13T14:45:38Z'
+- org: Makerspace-Amiens-2026-27
+  year: 2026-27
+  name: MachineWeek-Groupe03
+  group: '03'
+  display_name: MachineWeek - Groupe 03
+  description: null
+  repo_url: https://github.com/Makerspace-Amiens-2026-27/MachineWeek-Groupe03
+  pages_url: https://makerspace-amiens-2026-27.github.io/MachineWeek-Groupe03/
+  image_url: /assets/screenshots/makerspace-amiens-2026-27__machineweek-groupe03.png
+  topics: []
+  language: null
+  updated_at: '2026-12-13T14:45:46Z'
+- org: Makerspace-Amiens-2026-27
+  year: 2026-27
+  name: MachineWeek-Groupe04
+  group: '04'
+  display_name: MachineWeek - Groupe 04
+  description: null
+  repo_url: https://github.com/Makerspace-Amiens-2026-27/MachineWeek-Groupe04
+  pages_url: https://makerspace-amiens-2026-27.github.io/MachineWeek-Groupe04/
+  image_url: /assets/screenshots/makerspace-amiens-2026-27__machineweek-groupe04.png
+  topics: []
+  language: null
+  updated_at: '2026-12-13T14:45:54Z'
+- org: Makerspace-Amiens-2026-27
+  year: 2026-27
+  name: MachineWeek-Groupe05
+  group: '05'
+  display_name: MachineWeek - Groupe 05
+  description: null
+  repo_url: https://github.com/Makerspace-Amiens-2026-27/MachineWeek-Groupe05
+  pages_url: https://makerspace-amiens-2026-27.github.io/MachineWeek-Groupe05/
+  image_url: /assets/screenshots/makerspace-amiens-2026-27__machineweek-groupe05.png
+  topics: []
+  language: null
+  updated_at: '2026-12-13T14:46:00Z'
+- org: Makerspace-Amiens-2026-27
+  year: 2026-27
   name: Microcontroller2627-Groupe1
   group: '1'
   display_name: Microcontroller2627 - Groupe 1
