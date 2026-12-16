@@ -879,8 +879,8 @@
   pages_url: https://makerspace-amiens-2026-27.github.io/MachineWeek-Groupe02/
   image_url: /assets/screenshots/makerspace-amiens-2026-27__machineweek-groupe02.png
   topics: []
-  language: null
-  updated_at: '2026-12-13T14:45:38Z'
+  language: CSS
+  updated_at: '2026-12-15T19:03:27Z'
 - org: Makerspace-Amiens-2026-27
   year: 2026-27
   name: MachineWeek-Groupe03
@@ -1023,8 +1023,8 @@
   pages_url: https://makerspace-amiens-2026-27.github.io/Microcontroller2627-Groupe17/
   image_url: /assets/screenshots/makerspace-amiens-2026-27__microcontroller2627-groupe17.png
   topics: []
-  language: null
-  updated_at: '2026-11-13T08:43:57Z'
+  language: C++
+  updated_at: '2026-12-15T12:21:18Z'
 - org: Makerspace-Amiens-2026-27
   year: 2026-27
   name: Microcontroller2627-Groupe18
